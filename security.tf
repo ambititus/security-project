@@ -2,10 +2,10 @@ data "terraform_remote_state" "foo" {
   backend = "remote"
 
   config = {
-    organization = "company" # your organizational
+    organization = "example-ttlabs-org" # your organizational
 
     workspaces = {
-      name = "workspace"   # your workspace
+      name = "network-project"   # your workspace
     }
   }
 }
